@@ -3,7 +3,7 @@ Images are important for libappearancecell, they must be a certain size for opti
 ***
 
 ## Sizes:
-```180x360`` is the recommended image size
+- ``180x360`` is the recommended image size. More information on this will be provided soon
 
 ## Recommendations
 - The image must appear well on light and dark mode
