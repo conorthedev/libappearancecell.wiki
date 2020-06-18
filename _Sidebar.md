@@ -4,5 +4,5 @@
 * Usage
   * [[Basic Usage]]
   * [[Advanced]]
-* Technical
-  * [[Structure]]
+* Other
+  * [[Contributing]]
