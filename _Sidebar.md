@@ -3,6 +3,6 @@
 * [[Setup]]
 * Usage
   * [[Basic Usage]]
-  * [[Advanced]]
+  * [[Images]]
 * Other
   * [[Contributing]]
