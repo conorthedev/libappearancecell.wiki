@@ -39,16 +39,15 @@ The main class of libappearancecell is ``AppearanceSelectionTableCell``, this ha
 ### Standard Keys and Values
 | Key | Type | Description | Required?
 |----------|----------|--------------------|----------|
-| options | Array | An array of options that shows on the cell, contains an options entry (dict) | YES |
+| options | Array | An array of options that shows on the cell, contains dictionaries | YES |
 | defaults | String | The preferences identifier where you want libappearancecell to save values | YES |
 | PostNotification | String | A post notification to send once the value is written to the Preferences | NO |
 | key | String | The key which you want to save the selected option under, when accessing it from an NSDictionary it is an integer | YES |
 | height | Integer | Defines the default height of the cell, **this must always be 210** | YES |
 
-#### Options Array
+#### Options Dictionary
 | Key | Type | Description | Required?
 |----------|----------|--------------------|----------|
-| ``none`` | Dictionary | These have the keys ``text`` and ``image``. | YES |
 | text | String | The display name of the option, this should be a member of the dictionary | YES |
 | image | String | The name of the image you want displayed on the option, this should be a member of the dictionary | YES |
 
