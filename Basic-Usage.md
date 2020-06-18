@@ -45,11 +45,11 @@ The main class of libappearancecell is ``AppearanceSelectionTableCell``, this ha
 | key | String | The key which you want to save the selected option under, when accessing it from an NSDictionary it is an integer | YES |
 | height | Integer | Defines the default height of the cell, **this must always be 210** | YES |
 
-#### Options Dictionary
+#### ``options`` entry (dictionary)
 | Key | Type | Description | Required?
 |----------|----------|--------------------|----------|
-| text | String | The display name of the option, this should be a member of the dictionary | YES |
-| image | String | The name of the image you want displayed on the option, this should be a member of the dictionary | YES |
+| text | String | The display name of the option | YES |
+| image | String | The name of the image you want displayed on the option | YES |
 
 ### Other Keys and Values
 | Key | Type | Description
