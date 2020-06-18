@@ -8,10 +8,10 @@ This page outlines the details of how to get libappearancecell setup and ready f
     * Copy [libappearancecell.h](https://github.com/cbyrne/libappearancecell/blob/master/libappearancecell.h) to $THEOS/include/libappearancecell
     * Copy /usr/lib/libappearancecell.dylib (from your device) to $THEOS/lib
 3. Link libappearancecell in your bundle
-    * ```make
-      MyBundle_LIBRARIES = appearancecell
-      ```
+   ```make
+   MyBundle_LIBRARIES = appearancecell
+   ```
 4. Depend on libappearancecell
-    * ```control
-      Depends: mobilesubstrate, preferenceloader, me.conorthedev.libappearancecell
-      ```
+   ```control
+   Depends: mobilesubstrate, preferenceloader, me.conorthedev.libappearancecell
+   ```
